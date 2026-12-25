@@ -8,6 +8,7 @@ Overview: This repository documents my journey mastering embedded systems and Io
 |---|---|
 | [`C_Mastery`](C_Mastery) | C practice programs |
 | [`ESP32/MAC_Finder`](ESP32/MAC_Finder) | Prints the ESP32 and ESP32-S3 MAC addresses (ESP-IDF, PlatformIO) |
+| [`ESP32/ESP_NOW`](ESP32/ESP_NOW) | Sends packets between two ESP32 boards with ESP-NOW (ESP-IDF, PlatformIO) |
 
 Learning Path / Roadmap
 
