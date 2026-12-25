@@ -2,6 +2,13 @@ Embedded Systems and IoT Portfolio
 
 Overview: This repository documents my journey mastering embedded systems and IoT through projects, code samples, and technical write-ups. Skills demonstrated: C, ESP32, wireless networking, sensor integration, and system design.
 
+## Contents
+
+| Folder | What's inside |
+|---|---|
+| [`C_Mastery`](C_Mastery) | C practice programs |
+| [`ESP32/MAC_Finder`](ESP32/MAC_Finder) | Prints the ESP32 and ESP32-S3 MAC addresses (ESP-IDF, PlatformIO) |
+
 Learning Path / Roadmap
 
 Week 1: Core embedded programming
