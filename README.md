@@ -10,6 +10,7 @@ Overview: This repository documents my journey mastering embedded systems and Io
 | [`ESP32/MAC_Finder`](ESP32/MAC_Finder) | Prints the ESP32 and ESP32-S3 MAC addresses (ESP-IDF, PlatformIO) |
 | [`ESP32/ESP_NOW`](ESP32/ESP_NOW) | Sends packets between two ESP32 boards with ESP-NOW (ESP-IDF, PlatformIO) |
 | [`ESP32/Button_Interrupt`](ESP32/Button_Interrupt) | Counts button presses with a GPIO interrupt and debouncing (ESP-IDF, PlatformIO) |
+| [`ESP32/IO_Expander`](ESP32/IO_Expander) | Controls LEDs through an I2C I/O expander (ESP-IDF, PlatformIO) |
 
 Learning Path / Roadmap
 
